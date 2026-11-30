@@ -65,7 +65,7 @@ public class Mapper {
         coordonnees.setId(coordonneesDTO.id());
         coordonnees.setLatitude(coordonneesDTO.latitude());
         coordonnees.setLongitude(coordonneesDTO.longitude());
-        coordonnees.setJeuxId(coordonneesDTO.JeuxId());
+        coordonnees.setJeuxId(coordonneesDTO.jeuxId());
         return coordonnees;
     }
 
