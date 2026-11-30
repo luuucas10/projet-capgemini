@@ -9,7 +9,7 @@ import com.polytech.polytech.DTO.JeuxDTO;
 import com.polytech.polytech.services.JeuxService;
 
 @RestController
-@RequestMapping("/jeux")
+@RequestMapping("/api/jeux")
 public class JeuxController {
     private final JeuxService service;
 

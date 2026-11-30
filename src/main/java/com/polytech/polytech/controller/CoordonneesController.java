@@ -17,7 +17,7 @@ import com.polytech.polytech.DTO.CoordonneesDTO;
 import com.polytech.polytech.services.CoordonneesService;
 
 @RestController
-@RequestMapping("/coordonnees")
+@RequestMapping("/api/coordonnees")
 public class CoordonneesController {
     private final CoordonneesService service;
 
