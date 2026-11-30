@@ -1,0 +1,34 @@
+#top_title {
+  margin: 0;
+  padding: 10px;
+  color: white;
+  background-color: rgb(102, 57, 102);
+}
+
+#middle_title {
+  text-align: center;
+  font-size: 40px;
+}
+
+.inputs_div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.inputs {
+  width: 250px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.button {
+  padding: 8px 20px;
+  color: white;
+  background-color: rgb(102, 57, 102);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
