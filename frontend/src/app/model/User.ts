@@ -1,5 +1,5 @@
 export interface User {
-  id: String;
+  id: Number;
   nom: String;
   prenom: String;
   username: String;

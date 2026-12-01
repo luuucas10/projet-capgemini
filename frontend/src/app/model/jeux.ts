@@ -1,5 +1,5 @@
 export interface Jeux {
-  id: String;
+  id: Number;
   nom: String;
   quantite: String;
   description: String;
